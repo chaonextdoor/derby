@@ -4,3 +4,4 @@ gen
 test-output.tmp
 examples/hello/*.js
 *.gz
+config.bat
